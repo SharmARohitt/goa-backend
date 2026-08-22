@@ -1,0 +1,1030 @@
+[
+  {
+    "query_id": 1102432,
+    "query": "कॉर्पोरेशन क्या है?",
+    "language": "hi",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "निगम एक कंपनी या लोगों का समूह होता है जो एक एकल इकाई के रूप में कार्य करने के लिए अधिकृत होता है और कानून में इस प्रकार से मान्यता प्राप्त होती है।",
+    "relevant_passage_ids": [
+      5
+    ]
+  },
+  {
+    "query_id": 1102432,
+    "query": ". what is a corporation?",
+    "language": "en",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "A corporation is a company or group of people authorized to act as a single entity and recognized as such in law.",
+    "relevant_passage_ids": [
+      5
+    ]
+  },
+  {
+    "query_id": 1102431,
+    "query": "रेचल कार्सन ने क्यों एक दायित्व बर्दाश्त करने के लिए लिखा",
+    "language": "hi",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "रेचल कार्सन ने लिखा है कि \"द ओब्लिगेशन टू एंड्योर\" क्योंकि उनका मानना है कि जैसे-जैसे आदमी अवांछित कीड़ों और खरपतवारों को खत्म करने की कोशिश करता है, वैसे-वैसे वह वास्तव में पर्यावरण को प्रदूषित करके और अधिक समस्याएं पैदा कर रहा है।",
+    "relevant_passage_ids": [
+      4,
+      5
+    ]
+  },
+  {
+    "query_id": 1102431,
+    "query": "why did rachel carson write an obligation to endure",
+    "language": "en",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "Rachel Carson writes The Obligation to Endure because believes that as man tries to eliminate unwanted insects and weeds, however he is actually causing more problems by polluting the environment.",
+    "relevant_passage_ids": [
+      4,
+      5
+    ]
+  },
+  {
+    "query_id": 205107,
+    "query": "ईमानदारी या सच्चाई की परिभाषा",
+    "language": "hi",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "ईमानदारी: ईमानदार होने की स्थिति। \nनिष्ठा: ईमानदारी के संबंध में या उसके अतिरिक्त व्यक्ति का मूल्य और नैतिकता।",
+    "relevant_passage_ids": [
+      2,
+      4
+    ]
+  },
+  {
+    "query_id": 205107,
+    "query": "honesty or integrity definition",
+    "language": "en",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "Honesty: The condition of being honest. \nIntegrity: The value and morals of a individual in relation or in addition to honesty.",
+    "relevant_passage_ids": [
+      2,
+      4
+    ]
+  },
+  {
+    "query_id": 300122,
+    "query": "फ्रैंक गिफोर्ड ने कितनी महिलाओं से शादी की",
+    "language": "hi",
+    "query_type": "NUMERIC",
+    "expected_answer": "फ्रैंक गिफोर्ड ने तीन महिलाओं से शादी की।",
+    "relevant_passage_ids": [
+      1
+    ]
+  },
+  {
+    "query_id": 300122,
+    "query": "how many women did frank gifford marry",
+    "language": "en",
+    "query_type": "NUMERIC",
+    "expected_answer": "Frank Gifford married to three women.",
+    "relevant_passage_ids": [
+      1
+    ]
+  },
+  {
+    "query_id": 233826,
+    "query": "बाज़ कितनी तेजी से यात्रा करता है",
+    "language": "hi",
+    "query_type": "NUMERIC",
+    "expected_answer": "30 से 55 मील प्रति घंटा की रफ्तार से",
+    "relevant_passage_ids": [
+      0
+    ]
+  },
+  {
+    "query_id": 233826,
+    "query": "how fast does an eagle travel",
+    "language": "en",
+    "query_type": "NUMERIC",
+    "expected_answer": "30 to 55 mph",
+    "relevant_passage_ids": [
+      0
+    ]
+  },
+  {
+    "query_id": 1090355,
+    "query": "स्टबहब टोल फ्री नंबर",
+    "language": "hi",
+    "query_type": "NUMERIC",
+    "expected_answer": "स्टबहब का टोल मुक्त नंबर 866-788-2482 है।",
+    "relevant_passage_ids": [
+      7
+    ]
+  },
+  {
+    "query_id": 1090355,
+    "query": "stubhub toll free number",
+    "language": "en",
+    "query_type": "NUMERIC",
+    "expected_answer": "The toll free number of Stubhub is 866-788-2482.",
+    "relevant_passage_ids": [
+      7
+    ]
+  },
+  {
+    "query_id": 165349,
+    "query": "क्या डेल्टा बैंगलोर के लिए उड़ान भरता है?",
+    "language": "hi",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "सहमत हैं तो",
+    "relevant_passage_ids": [
+      0
+    ]
+  },
+  {
+    "query_id": 165349,
+    "query": "does delta fly to bangalore",
+    "language": "en",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "Yes",
+    "relevant_passage_ids": [
+      0
+    ]
+  },
+  {
+    "query_id": 260880,
+    "query": "कैंटालूप को कितने समय तक परिपक्व होना है",
+    "language": "hi",
+    "query_type": "NUMERIC",
+    "expected_answer": "90 दिनों का समय।",
+    "relevant_passage_ids": [
+      7
+    ]
+  },
+  {
+    "query_id": 260880,
+    "query": "how long for cantaloupe to mature",
+    "language": "en",
+    "query_type": "NUMERIC",
+    "expected_answer": "90 days.",
+    "relevant_passage_ids": [
+      7
+    ]
+  },
+  {
+    "query_id": 116898,
+    "query": "परिभाषा मनमानी है",
+    "language": "hi",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "कोई कार्रवाई या निर्णय जो तर्क या निर्णय पर आधारित नहीं है, बल्कि नियमों या मानकों की परवाह किए बिना व्यक्तिगत इच्छा या विवेक पर आधारित है।",
+    "relevant_passage_ids": [
+      0
+    ]
+  },
+  {
+    "query_id": 116898,
+    "query": "defination arbitrary",
+    "language": "en",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "A course of action or a decision that is not based on reason or judgment but on personal will or discretion without regard to rules or standards.",
+    "relevant_passage_ids": [
+      0
+    ]
+  },
+  {
+    "query_id": 1060361,
+    "query": "किन्ना पारस्परिक आदान-प्रदान होता है और इसकी समस्याएं क्या हैं",
+    "language": "hi",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "बार्टर एक प्रकार का व्यापार है जहां वस्तुओं या सेवाओं का आदान-प्रदान अन्य वस्तुओं या सेवाओं की एक निश्चित मात्रा के लिए किया जाता है; लेन-देन में कोई पैसा शामिल नहीं होता है। और अर्थशास्त्र में बार्टर प्रणाली की सबसे बड़ी समस्या यह है कि आदिम बार्टर के लिए जिनके साथ आप व्यापार करना चाहते हैं उनमें से किसी के पास आपकी आवश्यकता की कुछ वस्तु होनी चाहिए।",
+    "relevant_passage_ids": [
+      1,
+      9
+    ]
+  },
+  {
+    "query_id": 1060361,
+    "query": "what is barter system and its problems",
+    "language": "en",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "Barter is a type of trade where goods or services are exchanged for a certain amount of other goods or services; no money is involved in the transaction. And the biggest problem of the barter system in economics is that primitive barter requires those whom you wish to trade with must have something YOU want.",
+    "relevant_passage_ids": [
+      1,
+      9
+    ]
+  },
+  {
+    "query_id": 1090353,
+    "query": "जलवायु मौसम का अध्ययन",
+    "language": "hi",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "मौसम किसी क्षेत्र में वायुमंडल की दैनिक स्थिति और इसकी अल्पकालिक भिन्नताएँ हैं, जबकि जलवायु को सांख्यिकीय मौसम सूचना के रूप में परिभाषित किया गया है जो एक निर्दिष्ट अंतराल के लिए किसी दिए गए स्थान पर मौसम की भिन्नता का वर्णन करती है।",
+    "relevant_passage_ids": [
+      4
+    ]
+  },
+  {
+    "query_id": 1090353,
+    "query": "study of climate weather",
+    "language": "en",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "Weather is the day-to-day state of the atmosphere in a region and its short-term variations, whereas climate is defined as statistical weather information that describes the variation of weather at a given place for a specified interval.",
+    "relevant_passage_ids": [
+      4
+    ]
+  },
+  {
+    "query_id": 113570,
+    "query": "समाजशास्त्र की परिभाषा की संस्कृति",
+    "language": "hi",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "संस्कृति का व्यवस्थित विश्लेषण, जिसे आमतौर पर समाज के सदस्यों द्वारा उपयोग किए जाने वाले प्रतीकात्मक संकेतों के समूह के रूप में समझा जाता है, जैसा कि यह समाज में प्रकट होता है।",
+    "relevant_passage_ids": [
+      4
+    ]
+  },
+  {
+    "query_id": 113570,
+    "query": "culture of sociology definition",
+    "language": "en",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "The systematic analysis of culture, usually understood as the ensemble of symbolic codes used by a members of a society, as it is manifested in the society.",
+    "relevant_passage_ids": [
+      4
+    ]
+  },
+  {
+    "query_id": 126172,
+    "query": "मूलगामी गर्दन को परिभाषित करें",
+    "language": "hi",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "यह एक शल्य चिकित्सा प्रक्रिया है जिसका उपयोग सिर या गर्दन में कैंसरयुक्त ऊतकों या वृद्धि को हटाने के लिए किया जाता है।",
+    "relevant_passage_ids": [
+      2
+    ]
+  },
+  {
+    "query_id": 126172,
+    "query": "define radical neck",
+    "language": "en",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "It is a surgical procedure that is used to remove cancerous tissues or growths in the head or neck.",
+    "relevant_passage_ids": [
+      2
+    ]
+  },
+  {
+    "query_id": 331047,
+    "query": "कितने खर्च होते हैं यू.एस.एक्स. गेम्स?",
+    "language": "hi",
+    "query_type": "NUMERIC",
+    "expected_answer": "80 डॉलर से 250 डॉलर तक",
+    "relevant_passage_ids": [
+      0
+    ]
+  },
+  {
+    "query_id": 331047,
+    "query": "how much xbox games cost",
+    "language": "en",
+    "query_type": "NUMERIC",
+    "expected_answer": "$80 to $250",
+    "relevant_passage_ids": [
+      0
+    ]
+  },
+  {
+    "query_id": 1060359,
+    "query": "आधारभूत क्या है जीने में?",
+    "language": "hi",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "सिस-अभिनय डी.एन.ए. अनुक्रम आर.एन.ए. पोलीमरेज़ और प्रोटीन के समूह से जुड़ने वाले जो सीधे इस पर परस्पर क्रिया करते हैं, उन्हें बेसल ट्रांसक्रिप्शन उपकरण कहा जाता है।",
+    "relevant_passage_ids": [
+      2
+    ]
+  },
+  {
+    "query_id": 1060359,
+    "query": "what is basal in dna",
+    "language": "en",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "Bind to cis-acting DNA sequences RNA Polymerase and the group of protein that directly interact with it are called the basal transcription apparatus.",
+    "relevant_passage_ids": [
+      2
+    ]
+  },
+  {
+    "query_id": 267380,
+    "query": "आपको कितने समय तक कार्ब चक्र लगाना चाहिए",
+    "language": "hi",
+    "query_type": "NUMERIC",
+    "expected_answer": "दो और आठ सप्ताह",
+    "relevant_passage_ids": [
+      2
+    ]
+  },
+  {
+    "query_id": 267380,
+    "query": "how long should you carb cycle",
+    "language": "en",
+    "query_type": "NUMERIC",
+    "expected_answer": "Two and eight weeks",
+    "relevant_passage_ids": [
+      2
+    ]
+  },
+  {
+    "query_id": 1090352,
+    "query": "स्टाई कारण होता है",
+    "language": "hi",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "गुहांजनी पलक में तेल की ग्रंथियों के संक्रमण या स्टैफिलोकोकस जीवाणु के कारण होती है।",
+    "relevant_passage_ids": [
+      4
+    ]
+  },
+  {
+    "query_id": 1090352,
+    "query": "sty causes",
+    "language": "en",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "Styes are caused by infections of the oil glands in the eyelid, or staphylococcus bacteria.",
+    "relevant_passage_ids": [
+      4
+    ]
+  },
+  {
+    "query_id": 202891,
+    "query": "रेडिंग का उच्चतम रिकॉर्ड तापमान",
+    "language": "hi",
+    "query_type": "NUMERIC",
+    "expected_answer": "118 फ़ॉर्मations, 118 फ़ॉर्मations, 118 फ़ॉर्मations.",
+    "relevant_passage_ids": [
+      8
+    ]
+  },
+  {
+    "query_id": 202891,
+    "query": "highest record temperature for redding ca",
+    "language": "en",
+    "query_type": "NUMERIC",
+    "expected_answer": "118 F",
+    "relevant_passage_ids": [
+      8
+    ]
+  },
+  {
+    "query_id": 317450,
+    "query": "मैट लॉयर एक साल में कितना कमाता है",
+    "language": "hi",
+    "query_type": "NUMERIC",
+    "expected_answer": "20 मिलियन डॉलर",
+    "relevant_passage_ids": [
+      8
+    ]
+  },
+  {
+    "query_id": 317450,
+    "query": "how much does matt lauer make a year",
+    "language": "en",
+    "query_type": "NUMERIC",
+    "expected_answer": "$20 million",
+    "relevant_passage_ids": [
+      8
+    ]
+  },
+  {
+    "query_id": 373460,
+    "query": "एक 'एक्सेल शीट' कैसे प्रिंट करें",
+    "language": "hi",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "चरण 1. रिबन बार में FILE टैब पर क्लिक करके माइक्रोसॉफ्ट एक्सेल के प्रिंट फॉर्म में जाएं। चरण 2. फिर FILE मेनू में प्रिंट पर बाएं माउस क्लिक करें। चरण 3. प्रिंट फॉर्म पर, आप देख सकते हैं कि हमारी एक्सेल शीट तीन पृष्ठों पर फैली हुई है। पेज सेटअप पर क्लिक करें। चरण 4. पेज सेटअप संवाद दिखाई देगा। पेज टैब पर क्लिक करें और स्केलिंग अनुभाग देखें। फिट टू नामक एक विकल्प है, उस विकल्प को चुनने के लिए क्लिक करें।",
+    "relevant_passage_ids": [
+      9
+    ]
+  },
+  {
+    "query_id": 373460,
+    "query": "how to print an excel sheet",
+    "language": "en",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "Step 1. Go into Print form of Microsoft Excel by clicking on FILE tab in the Ribbon bar. Step 2. Then do left mouse click on Print in the FILE menu. Step 3. On the Print form, you can see that our excel sheet spread on three pages. Click on Page Setup. Step 4. The Page Setup dialog will show up. Click on Page tab and look at Scaling section. There is one option named Fit to, Click to select that option.",
+    "relevant_passage_ids": [
+      9
+    ]
+  },
+  {
+    "query_id": 116095,
+    "query": "डेथ हेड यूनिट्स की परिभाषा",
+    "language": "hi",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "डेथ्स हेड यूनिट जो अंततः सभी यातना शिविरों के संतरियों को बनाता था। अपने टोपी पर, वे खोपड़ी का एक चांदी का प्रतीक पहनते थे, वही प्रतीक जो वाफेन-एस.एस. द्वारा पहना जाता था। डेथ्स हेड का मतलब यह था कि वे मृत्यु के प्रति वफादार थे, न कि वे हत्यारे थे।",
+    "relevant_passage_ids": [
+      5,
+      6
+    ]
+  },
+  {
+    "query_id": 116095,
+    "query": "death head units definition",
+    "language": "en",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "Death's Head unit which eventually made up the guards of all the concentration camps. On their caps, they wore a silver emblem of a skull, the same emblem that was worn by the Waffen-SS.The death's head was supposed to signify that they were loyal to the death, not that they were murderers.",
+    "relevant_passage_ids": [
+      5,
+      6
+    ]
+  },
+  {
+    "query_id": 21860,
+    "query": "मक्का का भोजन और मक्का का आटा एक जैसा ही है।",
+    "language": "hi",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "हाँ, मक्का का आटा और मक्का का भोजन एक जैसा होता है।",
+    "relevant_passage_ids": [
+      3
+    ]
+  },
+  {
+    "query_id": 21860,
+    "query": "are corn meal and corn flour the same",
+    "language": "en",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "Yes, Corn flour and corn meal are the same.",
+    "relevant_passage_ids": [
+      3
+    ]
+  },
+  {
+    "query_id": 1060348,
+    "query": "क्या बुनियादी है?",
+    "language": "hi",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "बेसिक सामान्य-उद्देश्य वाली, उच्च-स्तरीय प्रोग्रामिंग भाषाओं का एक परिवार है जिसका डिजाइन दर्शन उपयोग में आसानी पर जोर देता है।",
+    "relevant_passage_ids": [
+      2
+    ]
+  },
+  {
+    "query_id": 1060348,
+    "query": "what is basic? uni",
+    "language": "en",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "BASIC is a family of general-purpose, high-level programming languages whose design philosophy emphasizes ease of use.",
+    "relevant_passage_ids": [
+      2
+    ]
+  },
+  {
+    "query_id": 158720,
+    "query": "क्या लाल स्वादिष्ट सेब अच्छी सेब की चटनी बनाते हैं?",
+    "language": "hi",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "कोई नहीं",
+    "relevant_passage_ids": [
+      3
+    ]
+  },
+  {
+    "query_id": 158720,
+    "query": "do red delicious apples make good applesauce",
+    "language": "en",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "No",
+    "relevant_passage_ids": [
+      3
+    ]
+  },
+  {
+    "query_id": 330463,
+    "query": "एक टिकट कवर कितना वजन करता है",
+    "language": "hi",
+    "query_type": "NUMERIC",
+    "expected_answer": "13 औंस",
+    "relevant_passage_ids": [
+      2
+    ]
+  },
+  {
+    "query_id": 330463,
+    "query": "how much weight does a stamp cover",
+    "language": "en",
+    "query_type": "NUMERIC",
+    "expected_answer": "13 ounces",
+    "relevant_passage_ids": [
+      2
+    ]
+  },
+  {
+    "query_id": 1090350,
+    "query": "वयस्कों में विस्थापन में सीमावर्ती व्यक्तित्व विकार के लक्षण",
+    "language": "hi",
+    "query_type": "ENTITY",
+    "expected_answer": "सीमावर्ती व्यक्तित्व विकार के लक्षणों में अन्य लक्षणों के अलावा रिश्तों में अस्थिरता की पुनरावृत्ति होना, परित्याग से बचने के प्रयास, पहचान में गड़बड़ी, आवेगशीलता, भावनात्मक अस्थिरता और पुरानी खालीपन की भावनाएँ शामिल हैं।",
+    "relevant_passage_ids": [
+      2
+    ]
+  },
+  {
+    "query_id": 1090350,
+    "query": "borderline personality disorder symptoms in adults displacement",
+    "language": "en",
+    "query_type": "ENTITY",
+    "expected_answer": "The symptoms of borderline personality disorder include a recurring pattern of instability in relationships, efforts to avoid abandonment, identity disturbance, impulsivity, emotional instability, and chronic feelings of emptiness, among other symptoms.",
+    "relevant_passage_ids": [
+      2
+    ]
+  },
+  {
+    "query_id": 190327,
+    "query": "विटामिन डी की मदद करने वाले खाद्य पदार्थ",
+    "language": "hi",
+    "query_type": "ENTITY",
+    "expected_answer": "वसायुक्त मछली का मांस, मछली के यकृत का तेल, गोमांस का यकृत, पनीर और अंडे की जर्दी।",
+    "relevant_passage_ids": [
+      2
+    ]
+  },
+  {
+    "query_id": 190327,
+    "query": "foods to help vitamin d",
+    "language": "en",
+    "query_type": "ENTITY",
+    "expected_answer": "The flesh of fatty fish, fish liver oils, beef liver, cheese, and egg yolks.",
+    "relevant_passage_ids": [
+      2
+    ]
+  },
+  {
+    "query_id": 44760,
+    "query": "कैरेबियन में दिसंबर का औसत तापमान",
+    "language": "hi",
+    "query_type": "NUMERIC",
+    "expected_answer": "औसत न्यूनतम 73.3 डिग्री से लेकर औसत अधिकतम 82.9 डिग्री तक।",
+    "relevant_passage_ids": [
+      0
+    ]
+  },
+  {
+    "query_id": 44760,
+    "query": "average temp in the caribbean december",
+    "language": "en",
+    "query_type": "NUMERIC",
+    "expected_answer": "Average low of 73.3 degrees to an average high of 82.9 degrees.",
+    "relevant_passage_ids": [
+      0
+    ]
+  },
+  {
+    "query_id": 271597,
+    "query": "मकई के एक कण को माइक्रोवेव में कितने समय तक पकाना है?",
+    "language": "hi",
+    "query_type": "NUMERIC",
+    "expected_answer": "4 से 5 मिनट के लिए 3-5 मिनट के लिए केवल 1 या 2 मिनट के लिए, 3 या 4 मिनट के लिए 4 मिनट।",
+    "relevant_passage_ids": [
+      5
+    ]
+  },
+  {
+    "query_id": 271597,
+    "query": "how long to microwave an ear of corn?",
+    "language": "en",
+    "query_type": "NUMERIC",
+    "expected_answer": "More than 4 ears of corn 3 to 5 minutes. For just 1 or 2 ears of corn, 3 minutes. For 3 or 4 ears, 4 minutes.",
+    "relevant_passage_ids": [
+      5
+    ]
+  },
+  {
+    "query_id": 131336,
+    "query": "स्थानीय डिस्क की परिभाषा",
+    "language": "hi",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "कंप्यूटर के अंदर एक डेटा संग्रहण उपकरण जो ऑपरेटिंग सिस्टम; सॉफ्टवेयर; और फाइलें, जैसे कि छवियाँ, संगीत, फिल्में और दस्तावेज़ रखता है।",
+    "relevant_passage_ids": [
+      0
+    ]
+  },
+  {
+    "query_id": 131336,
+    "query": "definition local disk",
+    "language": "en",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "A data storage device inside a computer that holds the operating system; software; and files, such as images, music, movies and documents.",
+    "relevant_passage_ids": [
+      0
+    ]
+  },
+  {
+    "query_id": 264507,
+    "query": "कंधे की रिकवरी कितने समय तक चलती है",
+    "language": "hi",
+    "query_type": "NUMERIC",
+    "expected_answer": "छह सप्ताह",
+    "relevant_passage_ids": [
+      7
+    ]
+  },
+  {
+    "query_id": 264507,
+    "query": "how long is shoulder recovery",
+    "language": "en",
+    "query_type": "NUMERIC",
+    "expected_answer": "Six weeks",
+    "relevant_passage_ids": [
+      7
+    ]
+  },
+  {
+    "query_id": 1101287,
+    "query": "क्या भारतीय लोग चावल खाते हैं?",
+    "language": "hi",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "हाँ, भारतीय लोग चावल खाते हैं।",
+    "relevant_passage_ids": [
+      3
+    ]
+  },
+  {
+    "query_id": 1101287,
+    "query": "do indians eat rice",
+    "language": "en",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "Yes, indians eat rice",
+    "relevant_passage_ids": [
+      3
+    ]
+  },
+  {
+    "query_id": 1090349,
+    "query": "सब स्लैब परिभाषा",
+    "language": "hi",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "उप-स्लैब अवदाबन या उप-स्लैब निचोड़ शायद सबसे विश्वसनीय और प्रभावी रेडॉन शमन तकनीक है।",
+    "relevant_passage_ids": [
+      1
+    ]
+  },
+  {
+    "query_id": 1090349,
+    "query": "sub slab definition",
+    "language": "en",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "Sub-slab depressurization or sub-slab suction is probably the most reliable and effective radon mitigation technique.",
+    "relevant_passage_ids": [
+      1
+    ]
+  },
+  {
+    "query_id": 232017,
+    "query": "फिलाडेल्फिया लैंकेस्टर से कितनी दूर है",
+    "language": "hi",
+    "query_type": "NUMERIC",
+    "expected_answer": "80 मील या 129 कि.मी.",
+    "relevant_passage_ids": [
+      4
+    ]
+  },
+  {
+    "query_id": 232017,
+    "query": "how far is philadelphia from lancaster pa",
+    "language": "en",
+    "query_type": "NUMERIC",
+    "expected_answer": "80 Miles or 129 Km.",
+    "relevant_passage_ids": [
+      4
+    ]
+  },
+  {
+    "query_id": 328321,
+    "query": "कवनसोलॉपर के गोदाम के लिए पर्यवेक्षक की वेतन दर कितनी है",
+    "language": "hi",
+    "query_type": "NUMERIC",
+    "expected_answer": "91,520 डॉलर से 135,200 डॉलर तक।",
+    "relevant_passage_ids": [
+      5
+    ]
+  },
+  {
+    "query_id": 328321,
+    "query": "how much supervisor pay rate for cvs warehouse",
+    "language": "en",
+    "query_type": "NUMERIC",
+    "expected_answer": "$91,520 to $135,200.",
+    "relevant_passage_ids": [
+      5
+    ]
+  },
+  {
+    "query_id": 59804,
+    "query": "छोटे खीरे में कैलोरी की मात्रा",
+    "language": "hi",
+    "query_type": "NUMERIC",
+    "expected_answer": "19 कैलोरी (पील्ड)।",
+    "relevant_passage_ids": [
+      7
+    ]
+  },
+  {
+    "query_id": 59804,
+    "query": "calories in a small cucumber",
+    "language": "en",
+    "query_type": "NUMERIC",
+    "expected_answer": "19 calories (Peeled).",
+    "relevant_passage_ids": [
+      7
+    ]
+  },
+  {
+    "query_id": 1060342,
+    "query": "बैटरी का जीवन क्या है",
+    "language": "hi",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "बैटरी के चार्ज होने से पहले आपके उपकरण कितने समय तक चलता है, यह \"बैटरी लाइफ\" है।",
+    "relevant_passage_ids": [
+      3
+    ]
+  },
+  {
+    "query_id": 1060342,
+    "query": "what is battery life f",
+    "language": "en",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "“Battery life” is the amount of time your device runs before it needs to be recharged.",
+    "relevant_passage_ids": [
+      3
+    ]
+  },
+  {
+    "query_id": 81945,
+    "query": "साइट्रिक्स ज़ेनैप सर्वर से कनेक्ट नहीं कर सकता है",
+    "language": "hi",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "माइक्रोसॉफ्ट मैनेजमेंट कंसोल टर्मिनल सेवा विन्यास खोलें, आई.सी.ए.-टी.सी.पी. श्रोत पर दाएं क्लिक करें और डिलीट पर क्लिक करें, हां पर क्लिक करें, एक्शन मेनू का विस्तार करें और क्रिएट न्यू कनेक्शन पर क्लिक करें।",
+    "relevant_passage_ids": [
+      7
+    ]
+  },
+  {
+    "query_id": 81945,
+    "query": "cannot connect to citrix xenapp server",
+    "language": "en",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "Open the Microsoft Management Console Terminal Services Configuration, right-click the ICA-tcp listener, and click Delete, Click Yes, Expand the Action menu and click Create New Connection.",
+    "relevant_passage_ids": [
+      7
+    ]
+  },
+  {
+    "query_id": 113649,
+    "query": "कर्ब इवेंट सेंटर",
+    "language": "hi",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "यह बेलमोंट की दक्षिण-पूर्व के सबसे मजबूत व्यापक विश्वविद्यालयों में से एक के रूप में स्थिति की पुष्टि करता है।",
+    "relevant_passage_ids": [
+      6
+    ]
+  },
+  {
+    "query_id": 113649,
+    "query": "curb event center",
+    "language": "en",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "It is affirms Belmont's status as one of the southeast's strongest comprehensive universities.",
+    "relevant_passage_ids": [
+      6
+    ]
+  },
+  {
+    "query_id": 129807,
+    "query": "परिभाषित करें: थ्रूपुट",
+    "language": "hi",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "यह एक माप है कि कोई प्रणाली एक निश्चित समय में कितनी इकाइयों की जानकारी का संसाधन कर सकती है।",
+    "relevant_passage_ids": [
+      3
+    ]
+  },
+  {
+    "query_id": 129807,
+    "query": "define: throughput",
+    "language": "en",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "It is a measure of how many units of information a system can process in a given amount of time.",
+    "relevant_passage_ids": [
+      3
+    ]
+  },
+  {
+    "query_id": 92849,
+    "query": "स्कॉट्सडेल रीसाइक्लिंग कार्यक्रम का शहर",
+    "language": "hi",
+    "query_type": "LOCATION",
+    "expected_answer": "स्कॉट्सडेल इलेक्ट्रॉनिक्स रीसाइक्लिंग इवेंट पर: 8 अक्टूबर 2016 - 7:30 बजे से 2:00 बजे तक अपने अवांछित इलेक्ट्रॉनिक्स को शहर के इलेक्ट्रॉनिक्स रीसाइक्लिंग कलेक्शन डे शनिवार, 8 अक्टूबर के लिए इकट्ठा करें। स्कॉट्सडेल निवासी शहर के कॉर्पोरेशन यार्ड, 9191 ई. सैन सल्वाडोर ड्राइव पर सुबह 7:30 बजे से दोपहर 2 बजे तक वस्तुओं को छोड़ सकते हैं।",
+    "relevant_passage_ids": [
+      8
+    ]
+  },
+  {
+    "query_id": 92849,
+    "query": "city of scottsdale recycling schedule",
+    "language": "en",
+    "query_type": "LOCATION",
+    "expected_answer": "City of Scottsdale Electronics Recycling Event on: 2016-October 8th 7:30 AM - 2:00 PM. Gather your unwanted electronics for the city’s Electronics Recycling Collection Day Saturday, Oct. 8th. Scottsdale residents can drop off items from 7:30 a.m. to 2 p.m. at the city’s Corporation Yard, 9191 E. San Salvador Drive.",
+    "relevant_passage_ids": [
+      8
+    ]
+  },
+  {
+    "query_id": 1100338,
+    "query": "गैलेंटाइन परिभाषा",
+    "language": "hi",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "गलैंटाइन एक फ्रांसीसी व्यंजन है जिसमें हड्डियाँ नहीं होती और मांस भरा होता है।",
+    "relevant_passage_ids": [
+      4
+    ]
+  },
+  {
+    "query_id": 1100338,
+    "query": "galantine definition",
+    "language": "en",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "A galantine is a French dish of de-boned stuffed meat.",
+    "relevant_passage_ids": [
+      4
+    ]
+  },
+  {
+    "query_id": 81586,
+    "query": "रद्द की गई जाँच की परिभाषा",
+    "language": "hi",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "रद्द किया गया चेक वह चेक है जो जमाकर्ता के खाते से साफ हो गया है और बैंक द्वारा रद्द कर दिया गया है।",
+    "relevant_passage_ids": [
+      7
+    ]
+  },
+  {
+    "query_id": 81586,
+    "query": "canceled check definition",
+    "language": "en",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "A canceled check is a check that has cleared the depositor's account and has been marked canceled by the bank.",
+    "relevant_passage_ids": [
+      7
+    ]
+  },
+  {
+    "query_id": 229215,
+    "query": "सुगंधित पानी कितना प्रभावी है",
+    "language": "hi",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "इस जादुई पानी का पाचन तंत्र पर अद्भुत प्रभाव पड़ता है और यह सूजन को काफी हद तक कम करता है।",
+    "relevant_passage_ids": [
+      0
+    ]
+  },
+  {
+    "query_id": 229215,
+    "query": "how effective are sassy water",
+    "language": "en",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "This magical water has amazing effect on the digestive system and significantly relieves bloating.",
+    "relevant_passage_ids": [
+      0
+    ]
+  },
+  {
+    "query_id": 211441,
+    "query": "आपका चेकिंग खाता आपके क्रेडिट अंक को कैसे प्रभावित कर सकता है",
+    "language": "hi",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "एक कठोर जाँच का उपयोग किया जाता है; हालाँकि यह आपके स्कोर को नकारात्मक रूप से प्रभावित कर सकता है, लेकिन यह आम तौर पर पाँच अंकों से अधिक नहीं होता है।",
+    "relevant_passage_ids": [
+      2
+    ]
+  },
+  {
+    "query_id": 211441,
+    "query": "how can your checking account affect your credit score",
+    "language": "en",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "A hard inquiry is used; while this can negatively affect your score, it is usually by no more than five points.",
+    "relevant_passage_ids": [
+      2
+    ]
+  },
+  {
+    "query_id": 265717,
+    "query": "कितने समय तक आई.आर.एस. रिकॉर्ड रखें",
+    "language": "hi",
+    "query_type": "NUMERIC",
+    "expected_answer": "तीन साल",
+    "relevant_passage_ids": [
+      2
+    ]
+  },
+  {
+    "query_id": 265717,
+    "query": "how long keep IRS records",
+    "language": "en",
+    "query_type": "NUMERIC",
+    "expected_answer": "Three years",
+    "relevant_passage_ids": [
+      2
+    ]
+  },
+  {
+    "query_id": 185914,
+    "query": "संघीय ठेकेदार की परिभाषा",
+    "language": "hi",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "वे व्यक्ति या नियोक्ता हैं जो एक विशिष्ट कार्य करने, श्रम और सामग्री की आपूर्ति करने, या उत्पादों और सेवाओं की बिक्री के लिए संयुक्त राज्य अमेरिका के साथ अनुबंध में प्रवेश करते हैं।",
+    "relevant_passage_ids": [
+      3
+    ]
+  },
+  {
+    "query_id": 185914,
+    "query": "federal contractor definition",
+    "language": "en",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "They are individuals or employers who enter into a contract with the United States to perform a specific job, supply labor and materials, or for the sale of products and services.",
+    "relevant_passage_ids": [
+      3
+    ]
+  },
+  {
+    "query_id": 1060341,
+    "query": "बट्टी क्या है",
+    "language": "hi",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "चीर बट्टी एक प्रकार की भूतिया रोशनी है जिसकी रिपोर्ट बन्नी घास के मैदानों में की गई है।",
+    "relevant_passage_ids": [
+      4
+    ]
+  },
+  {
+    "query_id": 1060341,
+    "query": "what is batti",
+    "language": "en",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "Cheer batti is a ghost light reported in the Banni grasslands.",
+    "relevant_passage_ids": [
+      4
+    ]
+  },
+  {
+    "query_id": 126636,
+    "query": "नियमित गतिविधि को परिभाषित करें।",
+    "language": "hi",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "अपराध के अवसर सिद्धांत का एक उपक्षेत्र जो अपराध की स्थितियों पर केंद्रित है।",
+    "relevant_passage_ids": [
+      4
+    ]
+  },
+  {
+    "query_id": 126636,
+    "query": "define routine activity",
+    "language": "en",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "A sub-field of crime opportunity theory that focuses on situations of crimes.",
+    "relevant_passage_ids": [
+      4
+    ]
+  },
+  {
+    "query_id": 53335,
+    "query": "दुनिया की सबसे बड़ी ओरिगामी",
+    "language": "hi",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "निंजा स्टार कैमडेन स्कोबे: कैमडेन एस",
+    "relevant_passage_ids": [
+      4
+    ]
+  },
+  {
+    "query_id": 53335,
+    "query": "biggest origami in the world",
+    "language": "en",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "Ninja Star Camden Scobey Camden S.",
+    "relevant_passage_ids": [
+      4
+    ]
+  },
+  {
+    "query_id": 160108,
+    "query": "क्या आप ठंडी शराब पी रहे हैं?",
+    "language": "hi",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "हाँ, बेहतर परिणामों के लिए 40-150 मिनट के लिए रेफ्रिजरेटर में ठंडी वाइन रखें।",
+    "relevant_passage_ids": [
+      5
+    ]
+  },
+  {
+    "query_id": 160108,
+    "query": "do you chill wine",
+    "language": "en",
+    "query_type": "DESCRIPTION",
+    "expected_answer": "Yes, chill wine in the refrigerator for 40–150 minutes, for better results.",
+    "relevant_passage_ids": [
+      5
+    ]
+  }
+]
